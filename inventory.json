@@ -1,7 +1,7 @@
 {
   "dealership": "North Shore Kia",
-  "generated_at": "2026-11-18T18:53:35",
-  "vehicle_count": 292,
+  "generated_at": "2026-12-10T11:40:25",
+  "vehicle_count": 323,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1660,6 +1660,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2027KiaCarnival HybridEX",
+      "vin": "KNDNC5KAXV6243710",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/71e833b702af.html",
+      "condition": "new",
+      "price": 55328.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New2027KiaCarnival Hybrid",
       "vin": "KNDNE5KA2V6230606",
       "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/2c02a50cd6b9.html",
@@ -1700,11 +1708,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2027KiaCarnival HybridSX",
+      "vin": "KNDNE5KA9V6243644",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/20fbedb66aa3.html",
+      "condition": "new",
+      "price": 60428.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New2027KiaCarnivalLX",
       "vin": "KNDNB5K33V6658159",
       "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/e8e3367f6958.html",
       "condition": "new",
       "price": 1299.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaCarnivalLX",
+      "vin": "KNDNB5K32V6680945",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/b903c0a4a93b.html",
+      "condition": "new",
+      "price": 50028.0,
       "price_currency": "CAD"
     },
     {
@@ -1740,11 +1764,51 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2027KiaEV3GT-Line",
+      "vin": "3KMDEDDC6VE008050",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/51a092796d03.html",
+      "condition": "new",
+      "price": 51529.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New2027KiaEV3Land",
       "vin": "3KMDCDDC0VE006428",
       "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/0bbc2e06060e.html",
       "condition": "new",
       "price": 49029.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaEV3Wind",
+      "vin": "3KMDBDDC4VE008010",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/a83c537ec2c3.html",
+      "condition": "new",
+      "price": 46529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaEV3Wind",
+      "vin": "3KMDBDDC0VE008232",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/44836e253d12.html",
+      "condition": "new",
+      "price": 46529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaEV4GT-Line Limited",
+      "vin": "KNAD54D3XV6026167",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/fabcb80269cf.html",
+      "condition": "new",
+      "price": 55629.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaEV5",
+      "vin": "KNDH5DDE4V7072576",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/bd189fe54535.html",
+      "condition": "new",
+      "price": 61029.0,
       "price_currency": "CAD"
     },
     {
@@ -1772,11 +1836,99 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2027KiaEV5",
+      "vin": "KNDH5DDE3V7072374",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/2cd28c453b0f.html",
+      "condition": "new",
+      "price": 61029.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaEV9",
+      "vin": "KNDAEFS57V6089717",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/15cf17cff651.html",
+      "condition": "new",
+      "price": 82279.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaEV9",
+      "vin": "KNDAEFS55V6089473",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/05a20a753aad.html",
+      "condition": "new",
+      "price": 82529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaEV9Land",
+      "vin": "KNDADFS50V6089593",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/df3dc9b938ba.html",
+      "condition": "new",
+      "price": 73779.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaEV9Land",
+      "vin": "KNDAFFS55V6090104",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/d3490f6995fd.html",
+      "condition": "new",
+      "price": 68029.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaEV9Land",
+      "vin": "KNDAFFS57V6089732",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/79664c759a6a.html",
+      "condition": "new",
+      "price": 67779.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaEV9Land",
+      "vin": "KNDADFS50V6088833",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/3ca48a4b7bec.html",
+      "condition": "new",
+      "price": 78729.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New2027KiaEV9Land",
       "vin": "KNDADFS5XV6088841",
       "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/4cfe01a286ad.html",
       "condition": "new",
       "price": 78529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaK4 HatchbackGT-Line Turbo",
+      "vin": "3KPFU5DC8VE441566",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/9194426551ba.html",
+      "condition": "new",
+      "price": 36278.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaPV5Basic",
+      "vin": "KNCWC4U16V5073643",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/32fc9017f9cc.html",
+      "condition": "new",
+      "price": 49779.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaPV5Basic",
+      "vin": "KNCWC4U15V5066490",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/13b3e031a95b.html",
+      "condition": "new",
+      "price": 49779.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaPV5Basic",
+      "vin": "KNCWC4U19V5066489",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/fd7272a1fbce.html",
+      "condition": "new",
+      "price": 49779.0,
       "price_currency": "CAD"
     },
     {
@@ -1788,11 +1940,49 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2027KiaPV5Basic",
+      "vin": "KNCWC4U11V5066518",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/6b6f97d50037.html",
+      "condition": "new",
+      "price": 49779.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaPV5Basic",
+      "vin": "KNCWC4U13V5066519",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/a8353a34bac1.html",
+      "condition": "new",
+      "price": 49779.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaPV5Basic",
+      "vin": "KNCWC4U1XV5073645",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/86b7db42c43e.html",
+      "condition": "new",
+      "price": 49779.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSeltos",
+      "vin": "KNDEECD17V5062534",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/45ba90e3d447.html",
+      "condition": "new"
+    },
+    {
       "name": "New2027KiaSeltosEX",
       "vin": "KNDECCD31V7070141",
       "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/9e3b11984377.html",
       "condition": "new",
       "price": 37178.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSeltosEX",
+      "vin": "KNDECCD30V5064763",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/c515cc465bf1.html",
+      "condition": "new",
+      "price": 40478.0,
       "price_currency": "CAD"
     },
     {
@@ -1838,14 +2028,6 @@
     {
       "name": "New2027KiaSeltosEX",
       "vin": "KNDECCD34V5023746",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/5f1a76cbd25c.html",
-      "condition": "new",
-      "price": 40478.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2027KiaSeltosEX",
-      "vin": "KNDECCD34V5023746",
       "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/9dfdbcb82e39.html",
       "condition": "new",
       "price": 40478.0,
@@ -1861,8 +2043,8 @@
     },
     {
       "name": "New2027KiaSeltosLX",
-      "vin": "KNDEBCD36V7026090",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/eea66348ebe7.html",
+      "vin": "KNDEBCD30V5062028",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/0e6bc8aac289.html",
       "condition": "new",
       "price": 34178.0,
       "price_currency": "CAD"
@@ -1885,14 +2067,6 @@
     },
     {
       "name": "New2027KiaSeltosLX",
-      "vin": "KNDEBCD32V5017673",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/02b77a56105e.html",
-      "condition": "new",
-      "price": 34178.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2027KiaSeltosLX",
       "vin": "KNDEB3D35V5033723",
       "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/2ad494dc9e8e.html",
       "condition": "new",
@@ -1901,10 +2075,18 @@
     },
     {
       "name": "New2027KiaSeltosLX",
-      "vin": "KNDEB3D31V7025168",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/3270d60f40c6.html",
+      "vin": "KNDEBCD39V7084985",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/9eafbbd0147d.html",
       "condition": "new",
-      "price": 31928.0,
+      "price": 34178.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSeltosLX",
+      "vin": "KNDEBCD38V5053335",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/90473ef920e4.html",
+      "condition": "new",
+      "price": 34178.0,
       "price_currency": "CAD"
     },
     {
@@ -1913,14 +2095,6 @@
       "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/129bce53ab92.html",
       "condition": "new",
       "price": 32178.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2027KiaSeltosLX",
-      "vin": "KNDEB3D35V5029297",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/f280743b2460.html",
-      "condition": "new",
-      "price": 32278.0,
       "price_currency": "CAD"
     },
     {
@@ -1940,11 +2114,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2027KiaSeltosLX",
-      "vin": "KNDEB3D30V5029546",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/9340211c75bd.html",
+      "name": "New2027KiaSeltosX-Line SX",
+      "vin": "KNDEECD70V5064209",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/fae092cffaa6.html",
       "condition": "new",
-      "price": 32178.0,
+      "price": 44978.0,
       "price_currency": "CAD"
     },
     {
@@ -1956,17 +2130,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2027KiaSeltosX-Line SX",
-      "vin": "KNDEECD78V7015182",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/88eae1a9003e.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027KiaSeltosX-Line SX",
-      "vin": "KNDEECD74V5019015",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/ea231d1ef6eb.html",
+      "name": "New2027KiaSportageEX",
+      "vin": "KNDPVCDF8V7564560",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/3cf5a9a89786.html",
       "condition": "new",
-      "price": 44978.0,
+      "price": 45878.0,
       "price_currency": "CAD"
     },
     {
@@ -2007,14 +2175,6 @@
       "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/700dc018b69e.html",
       "condition": "new",
       "price": 45128.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2027KiaSportage HybridEX",
-      "vin": "KNDPVDDG6V7433643",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/789d9c3d6813.html",
-      "condition": "new",
-      "price": 45378.0,
       "price_currency": "CAD"
     },
     {
@@ -2089,6 +2249,22 @@
     },
     {
       "name": "New2027KiaSportage HybridEX Premium",
+      "vin": "KNDPVDDG6V7476881",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/a92c59532399.html",
+      "condition": "new",
+      "price": 48378.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSportage HybridEX Premium",
+      "vin": "KNDPVDDG6V7476671",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/92004695ca38.html",
+      "condition": "new",
+      "price": 48378.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSportage HybridEX Premium",
       "vin": "KNDPVDDG0V7462989",
       "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/248833549f19.html",
       "condition": "new",
@@ -2128,11 +2304,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2027KiaSportage HybridSX",
-      "vin": "KNDPXDDG3V7414252",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/e68fe6a1a8ee.html",
+      "name": "New2027KiaSportage HybridSX-Prestige",
+      "vin": "KNDPXDDG8V7478013",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/3c1bf8700f14.html",
       "condition": "new",
-      "price": 51628.0,
+      "price": 51878.0,
       "price_currency": "CAD"
     },
     {
@@ -2161,8 +2337,40 @@
     },
     {
       "name": "New2027KiaSportage HybridSX-Prestige",
+      "vin": "KNDPXDDG7V7477130",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/af6be020cc98.html",
+      "condition": "new",
+      "price": 51878.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSportage HybridSX-Prestige",
+      "vin": "KNDPXDDG4V7483595",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/dc28630e5ed2.html",
+      "condition": "new",
+      "price": 51878.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSportage HybridSX-Prestige",
+      "vin": "KNDPXDDG8V7483339",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/063fbc35c074.html",
+      "condition": "new",
+      "price": 51878.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSportage HybridSX-Prestige",
       "vin": "KNDPXDDG0V7462808",
       "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/7b52f9dee7b3.html",
+      "condition": "new",
+      "price": 51878.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSportage HybridSX-Prestige",
+      "vin": "KNDPXDDG5V7476655",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/06a8137022cb.html",
       "condition": "new",
       "price": 51878.0,
       "price_currency": "CAD"
@@ -2185,8 +2393,32 @@
     },
     {
       "name": "New2027KiaSportage HybridSX-Prestige",
+      "vin": "KNDPXDDGXV7476134",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/8bf9b01bc443.html",
+      "condition": "new",
+      "price": 51878.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSportage HybridSX-Prestige",
       "vin": "KNDPXDDG9V7465951",
       "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/3f7db921af42.html",
+      "condition": "new",
+      "price": 51878.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSportage HybridSX-Prestige",
+      "vin": "KNDPXDDG5V7491155",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/f44090e61c66.html",
+      "condition": "new",
+      "price": 51628.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSportage HybridSX-Prestige",
+      "vin": "KNDPXDDG7V7477905",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/deecb721f0ea.html",
       "condition": "new",
       "price": 51878.0,
       "price_currency": "CAD"
@@ -2197,6 +2429,22 @@
       "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/ce61a889e04d.html",
       "condition": "new",
       "price": 51878.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSportage HybridSX-Prestige",
+      "vin": "KNDPXDDG6V7477006",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/b81117a70671.html",
+      "condition": "new",
+      "price": 51628.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027KiaSportageLX",
+      "vin": "KNDPUCDF8V7567302",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-kia-mirror/new/e3b8c8d31247.html",
+      "condition": "new",
+      "price": 42128.0,
       "price_currency": "CAD"
     },
     {
